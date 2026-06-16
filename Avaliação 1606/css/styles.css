@@ -1,0 +1,31 @@
+:root{
+--cor-header:red;
+--cor-footer: red;
+--cor-background: gray;
+--cor-texto: black;
+--cor-h1: beige;
+}
+
+header{
+    height: 8vh;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--cor-background);
+}
+
+.navbar{
+
+}
+
+.destaque{
+
+}
+
+.beneficios{
+
+}
+
+.formulario{
+
+}
+
